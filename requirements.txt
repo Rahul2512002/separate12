@@ -1,0 +1,8 @@
+torch
+audio-separator[gpu]
+onnxruntime-gpu==1.20.2
+gradio
+soundfile
+librosa
+imageio-ffmpeg
+numpy

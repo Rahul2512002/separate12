@@ -1,0 +1,10 @@
+models/
+stems_12/
+stems_tmp/
+__pycache__/
+*.wav
+*.mp3
+*.zip
+*.ckpt
+*.onnx
+*.pth
